@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/3299148?v=4
 source:
   project: https://github.com/awslabs/mcp
-  commit: 7bace1f81455088b6690a44e99cabb602259ddf7
+  commit: c3e3e930a5c4796a233b75d595c87a150d4bf5d4
   directory: src/amazon-kendra-index-mcp-server
 config:
   description: Configure AWS credentials and Kendra Index settings
