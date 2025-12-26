@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/13128444?v=4
 source:
   project: https://github.com/line/line-bot-mcp-server
-  commit: f65cc1923f01da71427330d854e9dd77175585d6
+  commit: 961ac6d1c43ec8059926d7cb5bf906d30955c7e8
 config:
   description: Configure the connection to LINE
   secrets:
